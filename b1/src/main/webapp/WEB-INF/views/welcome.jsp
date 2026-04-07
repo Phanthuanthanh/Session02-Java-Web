@@ -15,7 +15,7 @@
     <p>Bộ phận: <strong>${department}</strong></p>
 </div>
 </body>
-</html
+</html>
 <%--
   1. Lỗi MyWebAppInitializer: "/api/*" khiến /welcome bị 404 vì DispatcherServlet chỉ nhận
      các request bắt đầu bằng /api/. Các URL khác (như /welcome) sẽ bị Tomcat bỏ qua.
